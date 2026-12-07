@@ -1,24 +1,5 @@
 [
   {
-    "run_at": "2026-10-29T07:36:49.728966+00:00",
-    "offers": [],
-    "counts": {
-      "jobscz": {
-        "total_found": 0,
-        "new": 0
-      },
-      "pracecz": {
-        "total_found": 58,
-        "new": 0
-      },
-      "startupjobs": {
-        "total_found": 20,
-        "new": 0
-      }
-    },
-    "warnings": []
-  },
-  {
     "run_at": "2026-10-29T07:41:36.944488+00:00",
     "offers": [],
     "counts": {
@@ -28561,5 +28542,307 @@
       }
     },
     "warnings": []
+  },
+  {
+    "run_at": "2026-12-07T22:49:40.312528+00:00",
+    "offers": [
+      {
+        "id": "511afe45-9da0-4010-b0dd-5dbe1934583b",
+        "site": "pracecz",
+        "title": "Řidič – rozvoz a instalace elektrospotřebičů | 70–80 000 Kč",
+        "url": "https://www.prace.cz/nabidka/511afe45-9da0-4010-b0dd-5dbe1934583b/?rps=2077",
+        "employer": "FA Dvořáček s.r.o.",
+        "salary": "70 000 – 80 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "9b56ce84-cac7-43be-a391-2e88db80be7a",
+        "site": "pracecz",
+        "title": "📦 Rozvoz léků a zásilek – 180 Kč/hod + dýška + firemní auto včetně PHM!",
+        "url": "https://www.prace.cz/nabidka/9b56ce84-cac7-43be-a391-2e88db80be7a/?rps=2077",
+        "employer": "21 Consult Group s.r.o.",
+        "salary": "30 000 – 50 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "13665b2b-818a-4d7a-b1b7-f30e65096c6f",
+        "site": "pracecz",
+        "title": "AUTOMECHANIK/SERVISNÍ TECHNIK - Praha 10 ( menší, přátelský kolektiv)",
+        "url": "https://www.prace.cz/nabidka/13665b2b-818a-4d7a-b1b7-f30e65096c6f/?rps=2077",
+        "employer": "Unikont Group s.r.o.",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "42b7d151-ecf3-42ac-937b-8094437eac20",
+        "site": "pracecz",
+        "title": "Ředitel/ka projektu (činžovní domy)",
+        "url": "https://www.prace.cz/firma/mg50a1-satpo-management-s-r-o/nabidka/42b7d151-ecf3-42ac-937b-8094437eac20/?rps=2077",
+        "employer": "SATPO management, s.r.o.",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "c4ab4579-8dce-4e6e-a43d-c93aef055749",
+        "site": "pracecz",
+        "title": "Kancelářská práce v Praze za 39 000 Kč + bonusy, i bez praxe",
+        "url": "https://www.prace.cz/nabidka/c4ab4579-8dce-4e6e-a43d-c93aef055749/?rps=2077",
+        "employer": "Wonderful Target Solution s.r.o.",
+        "salary": "55 000 – 90 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "bd81b119-2805-4ea2-925e-cbe20ab45fa6",
+        "site": "pracecz",
+        "title": "Mzdový/á účetní - zástup za MD/RD",
+        "url": "https://www.prace.cz/firma/46afz7-lidl-ceska-republika-s-r-o/nabidka/bd81b119-2805-4ea2-925e-cbe20ab45fa6/?rps=2077",
+        "employer": "Lidl Česká republika s.r.o.",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "b70e65c7-8934-4d16-9cdc-39cfc86d3765",
+        "site": "pracecz",
+        "title": "FINANČNÍ ÚČETNÍ",
+        "url": "https://www.prace.cz/firma/ma63nt-invelt-s-r-o/nabidka/b70e65c7-8934-4d16-9cdc-39cfc86d3765/?rps=2077",
+        "employer": "invelt - s.r.o.",
+        "salary": "45 000 – 65 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "5979acda-afed-4cb1-b52c-4842439e12ae",
+        "site": "pracecz",
+        "title": "Marketingový manažer/ka",
+        "url": "https://www.prace.cz/nabidka/5979acda-afed-4cb1-b52c-4842439e12ae/?rps=2077",
+        "employer": "PŘEDVÝBĚR.CZ a.s.",
+        "salary": "80 000 – 100 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "a41d701d-89bf-44bb-9dde-8c8c1628bf3d",
+        "site": "pracecz",
+        "title": "Obchodník pro HVAC",
+        "url": "https://www.prace.cz/nabidka/a41d701d-89bf-44bb-9dde-8c8c1628bf3d/?rps=2077",
+        "employer": "melscher czech s.r.o.",
+        "salary": "35 000 – 60 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "1cfb02ed-5911-4e7c-adc9-090000ab2f79",
+        "site": "pracecz",
+        "title": "Technik dopravní signalizace",
+        "url": "https://www.prace.cz/nabidka/1cfb02ed-5911-4e7c-adc9-090000ab2f79/?rps=2077",
+        "employer": "PŘEDVÝBĚR.CZ a.s.",
+        "salary": "40 000 – 60 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "e57f89a5-70e9-4a42-9190-98d9fa37d7fc",
+        "site": "pracecz",
+        "title": "Area Sales Mngr. regionu Praha a severní Čechy - HORECA",
+        "url": "https://www.prace.cz/nabidka/e57f89a5-70e9-4a42-9190-98d9fa37d7fc/?rps=2077",
+        "employer": "PŘEDVÝBĚR.CZ a.s.",
+        "salary": "45 000 – 55 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "9d7b388e-4cb2-4700-92c1-6a8a6be7b3c2",
+        "site": "pracecz",
+        "title": "Marketing Specialist pro PLAYzone | Counter-Strike 2",
+        "url": "https://www.prace.cz/firma/jca7hj-tv-prima/nabidka/9d7b388e-4cb2-4700-92c1-6a8a6be7b3c2/?rps=2077",
+        "employer": "TV Prima",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "aa823327-f7c6-45f3-9441-3fd336ea6ba8",
+        "site": "pracecz",
+        "title": "OBCHODNÍ KONZULTANT / OBCHODNÍ KONZULTANTKA",
+        "url": "https://www.prace.cz/nabidka/aa823327-f7c6-45f3-9441-3fd336ea6ba8/?rps=2077",
+        "employer": "AWA PARTNERS International s.r.o.",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "8838633e-574f-4ce4-9386-8525ed12022c",
+        "site": "pracecz",
+        "title": "Řidič sk. B",
+        "url": "https://www.prace.cz/nabidka/8838633e-574f-4ce4-9386-8525ed12022c/?rps=2077",
+        "employer": "MH Firm-Transport s.r.o.",
+        "salary": "30 000 – 50 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "13f82d19-f024-4f0a-a8f6-18dae5938968",
+        "site": "pracecz",
+        "title": "Jsi z gastra a potřebuješ změnu? Vybuduj si kariéru u nás!",
+        "url": "https://www.prace.cz/firma/gqjsb7-usetreno-cz-s-r-o/nabidka/13f82d19-f024-4f0a-a8f6-18dae5938968/?rps=2077",
+        "employer": "Ušetřeno.cz s.r.o.",
+        "salary": "40 000 – 80 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "32bc3d64-ff92-46bd-855a-de2db81cd0a5",
+        "site": "pracecz",
+        "title": "MANAŽER/KA PRO KLÍČOVÉ ZÁKAZNÍKY",
+        "url": "https://www.prace.cz/firma/ymbscb-vekra-s-r-o/nabidka/32bc3d64-ff92-46bd-855a-de2db81cd0a5/?rps=2077",
+        "employer": "Vekra s.r.o.",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "fe765f4d-67ae-4bfa-a6c1-23d975a7529d",
+        "site": "pracecz",
+        "title": "Řidič – auto s hydraulickou rukou",
+        "url": "https://www.prace.cz/firma/am38nq-stavebniny-dek-a-s/nabidka/fe765f4d-67ae-4bfa-a6c1-23d975a7529d/?rps=2077",
+        "employer": "Stavebniny DEK a.s.",
+        "salary": "50 000 – 51 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "e55e1176-a2fa-4d2c-972e-7bac0cf12eed",
+        "site": "pracecz",
+        "title": "Řidič – auto s hydraulickou rukou",
+        "url": "https://www.prace.cz/firma/am38nq-stavebniny-dek-a-s/nabidka/e55e1176-a2fa-4d2c-972e-7bac0cf12eed/?rps=2077",
+        "employer": "Stavebniny DEK a.s.",
+        "salary": "50 000 – 51 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "d73568ac-a8c8-4942-a442-e49d2ec20b5b",
+        "site": "pracecz",
+        "title": "Hledáš práci, která ti zajistí stabilní a vysoký příjem? - Praha",
+        "url": "https://www.prace.cz/nabidka/d73568ac-a8c8-4942-a442-e49d2ec20b5b/?rps=2077",
+        "employer": "Czech Invest Solutions, s.r.o.",
+        "salary": "47 000 – 69 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "bec73a91-65b0-456f-847b-08ca46351b0d",
+        "site": "pracecz",
+        "title": "🚀 Start kariéry bez zkušeností (FIX+ PROVIZE) - Florenc",
+        "url": "https://www.prace.cz/nabidka/bec73a91-65b0-456f-847b-08ca46351b0d/?rps=2077",
+        "employer": "Traditional Stocks Marketing s.r.o.",
+        "salary": "55 000 – 90 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "30ced464-6668-4121-8c84-b4e3ff09da22",
+        "site": "pracecz",
+        "title": "Back office specialista / specialistka cestovní kanceláře",
+        "url": "https://www.prace.cz/nabidka/30ced464-6668-4121-8c84-b4e3ff09da22/?rps=2077",
+        "employer": "CK2 s.r.o.",
+        "salary": "42 000 – 52 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "fd70ab7d-f4f2-4667-a6fc-402525d79855",
+        "site": "pracecz",
+        "title": "VEDOUCÍ ADMINISTRATIVY POJISTNÝCH UDÁLOSTÍ - PRAHA",
+        "url": "https://www.prace.cz/nabidka/fd70ab7d-f4f2-4667-a6fc-402525d79855/?rps=2077",
+        "employer": "Slavia pojišťovna a.s.",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "d7734bdd-4bfe-4cd6-ae75-a1412a526ea9",
+        "site": "pracecz",
+        "title": "Office manažer/ka",
+        "url": "https://www.prace.cz/nabidka/d7734bdd-4bfe-4cd6-ae75-a1412a526ea9/?rps=2077",
+        "employer": "KBP Back Office s.r.o.",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "4d5c57a6-61f3-4b80-8d3a-80d023737f2b",
+        "site": "pracecz",
+        "title": "EU Grants Advisor and Manager",
+        "url": "https://www.prace.cz/firma/5n0saf-enovation-s-r-o/nabidka/4d5c57a6-61f3-4b80-8d3a-80d023737f2b/?rps=2077",
+        "employer": "enovation s.r.o.",
+        "salary": null,
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "37baeede-e377-498c-9acd-0ac1f4c0e16e",
+        "site": "pracecz",
+        "title": "Cukrář/ka a šéfcukrář/ka do Catering Melodie: sladké tečky pro tisíce hostů",
+        "url": "https://www.prace.cz/nabidka/37baeede-e377-498c-9acd-0ac1f4c0e16e/?rps=2077",
+        "employer": "N-GASTRO CZ a.s.",
+        "salary": "35 000 – 50 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "07d71932-2b27-4280-bc93-740c0f9be24f",
+        "site": "pracecz",
+        "title": "📈 Začni kariéru na burze. Bez zkušeností, zaučíme tě. 4 dny týdně, 50 - 150k+ měsíčně 🚀",
+        "url": "https://www.prace.cz/nabidka/07d71932-2b27-4280-bc93-740c0f9be24f/?rps=2077",
+        "employer": "SalesDesk Czech Republic s.r.o.",
+        "salary": "50 000 – 100 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "c0d032cd-cd4e-4db9-9f7c-05b2bfa7ffcf",
+        "site": "pracecz",
+        "title": "KURÝR – Bolt Food, foodora, Wolt | BONUS až 8 000 Kč",
+        "url": "https://www.prace.cz/nabidka/c0d032cd-cd4e-4db9-9f7c-05b2bfa7ffcf/?rps=2077",
+        "employer": "Gastro consus s.r.o.",
+        "salary": "40 000 – 80 000 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      },
+      {
+        "id": "22711fa7-7d13-48fb-8cac-6743d55be273",
+        "site": "pracecz",
+        "title": "Údržbář - elektrikář (Praha - Čakovice)",
+        "url": "https://www.prace.cz/firma/4chweh-globus-cr-v-o-s/nabidka/22711fa7-7d13-48fb-8cac-6743d55be273/?rps=2077",
+        "employer": "Globus ČR, v.o.s.",
+        "salary": "50 035 Kč/měsíc",
+        "posted": null,
+        "found_at": "2026-12-07T22:49:40.312528+00:00"
+      }
+    ],
+    "counts": {
+      "jobscz": {
+        "total_found": 0,
+        "new": 0
+      },
+      "pracecz": {
+        "total_found": 159,
+        "new": 28
+      },
+      "startupjobs": {
+        "total_found": 20,
+        "new": 0
+      }
+    },
+    "warnings": [
+      "Jobs.cz: nenalezena žádná nabídka. Scraper pravděpodobně potřebuje seřídit (zkontroluj search_urls a detail_url_pattern v config/settings.yaml)."
+    ]
   }
 ]
