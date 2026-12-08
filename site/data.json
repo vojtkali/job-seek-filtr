@@ -1,96 +1,6 @@
 {
-  "generated_at": "2026-12-07T22:49:40.312528+00:00",
+  "generated_at": "2026-12-08T21:25:57.931536+00:00",
   "runs": [
-    {
-      "run_at": "2026-11-17T18:29:34.178203+00:00",
-      "offers": [
-        {
-          "id": "2001513953",
-          "site": "jobscz",
-          "title": "Obchodní zástupce (m/ž)",
-          "url": "https://www.jobs.cz/rpd/2001513953/?searchId=de9eadee-84a8-4871-a7e5-9e13fc38bd52&rps=233",
-          "employer": "KANDIDÁTI s.r.o.",
-          "salary": "45 000 ‍–‍ 75 000 Kč",
-          "posted": "Aktualizováno před 25 minutami",
-          "found_at": "2026-11-17T18:29:34.178203+00:00"
-        },
-        {
-          "id": "2001513291",
-          "site": "jobscz",
-          "title": "Vedoucí nepřímého nákupu",
-          "url": "https://www.jobs.cz/rpd/2001513291/?searchId=f5a116bb-be3d-42b3-a855-c9eb6205f79c&rps=233",
-          "employer": "Triangle Recruitment CZ s.r.o.",
-          "salary": "80 000 ‍–‍ 100 000 Kč",
-          "posted": "Aktualizováno dnes",
-          "found_at": "2026-11-17T18:29:34.178203+00:00"
-        },
-        {
-          "id": "2001538847",
-          "site": "jobscz",
-          "title": "Pracovník/ce a obsluha bistra",
-          "url": "https://www.jobs.cz/rpd/2001538847/?searchId=6d6b86dc-2d2f-46b8-acf0-2429aef85171&rps=233",
-          "employer": "TIAOZI s.r.o.",
-          "salary": "45 000 ‍–‍ 70 000 Kč",
-          "posted": "Přidáno dnes",
-          "found_at": "2026-11-17T18:29:34.178203+00:00"
-        },
-        {
-          "id": "2001538965",
-          "site": "jobscz",
-          "title": "✨ Hledáme milou posilu pro luxusní showroom v Praze (60-90K měsíčně)",
-          "url": "https://www.jobs.cz/rpd/2001538965/?searchId=6d6b86dc-2d2f-46b8-acf0-2429aef85171&rps=233",
-          "employer": "ELODY s.r.o.",
-          "salary": "60 000 ‍–‍ 90 000 Kč",
-          "posted": "Přidáno dnes",
-          "found_at": "2026-11-17T18:29:34.178203+00:00"
-        },
-        {
-          "id": "2001505290",
-          "site": "jobscz",
-          "title": "Marketing & Sales Manager",
-          "url": "https://www.jobs.cz/rpd/2001505290/?searchId=0fcd9c80-6281-4679-a574-2dc30157a1cb&rps=233",
-          "employer": "IPSOS s.r.o.",
-          "salary": null,
-          "posted": "Aktualizováno dnes",
-          "found_at": "2026-11-17T18:29:34.178203+00:00"
-        },
-        {
-          "id": "2001512668",
-          "site": "jobscz",
-          "title": "Senior Salesforce Administrator | Prague / US Team",
-          "url": "https://www.jobs.cz/rpd/2001512668/?searchId=0fcd9c80-6281-4679-a574-2dc30157a1cb&rps=233",
-          "employer": "VIVnetworks.com s.r.o.",
-          "salary": null,
-          "posted": "Aktualizováno dnes",
-          "found_at": "2026-11-17T18:29:34.178203+00:00"
-        },
-        {
-          "id": "abb50f92-acff-40a6-8812-c19e228bf716",
-          "site": "pracecz",
-          "title": "✨ Hledáme milou posilu pro luxusní showroom v Praze (60-90K měsíčně)",
-          "url": "https://www.prace.cz/nabidka/abb50f92-acff-40a6-8812-c19e228bf716/?rps=2077",
-          "employer": "ELODY s.r.o.",
-          "salary": "60 000 – 90 000 Kč/měsíc",
-          "posted": "Jen pár hodin",
-          "found_at": "2026-11-17T18:29:34.178203+00:00"
-        }
-      ],
-      "counts": {
-        "jobscz": {
-          "total_found": 240,
-          "new": 21
-        },
-        "pracecz": {
-          "total_found": 122,
-          "new": 6
-        },
-        "startupjobs": {
-          "total_found": 20,
-          "new": 0
-        }
-      },
-      "warnings": []
-    },
     {
       "run_at": "2026-11-18T17:58:42.181774+00:00",
       "offers": [
@@ -4404,6 +4314,456 @@
       "warnings": [
         "Jobs.cz: nenalezena žádná nabídka. Scraper pravděpodobně potřebuje seřídit (zkontroluj search_urls a detail_url_pattern v config/settings.yaml)."
       ]
+    },
+    {
+      "run_at": "2026-12-08T21:25:57.931536+00:00",
+      "offers": [
+        {
+          "id": "2001578414",
+          "site": "jobscz",
+          "title": "Obchodní manažer",
+          "url": "https://www.jobs.cz/rpd/2001578414/?searchId=190509fd-cc61-41f8-bbef-7aaca6c30c7c&rps=233",
+          "employer": "PAIRAM Solution s.r.o.",
+          "salary": "80 000 ‍–‍ 160 000 Kč",
+          "posted": "Přidáno před 3 hodinami",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001578338",
+          "site": "jobscz",
+          "title": "PtP Specialist Lead (temporary)",
+          "url": "https://www.jobs.cz/rpd/2001578338/?searchId=190509fd-cc61-41f8-bbef-7aaca6c30c7c&rps=233",
+          "employer": "Epiroc Czech Republic s.r.o.",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001578295",
+          "site": "jobscz",
+          "title": "lídr pro rozvoj školy, vzdělávání a nábor nových žáků School Development & Leadership Ma",
+          "url": "https://www.jobs.cz/rpd/2001578295/?searchId=190509fd-cc61-41f8-bbef-7aaca6c30c7c&rps=233",
+          "employer": "VĚDA základní škola a jazyková škola s právem státní jazykové zkoušky s.r.o.",
+          "salary": "50 000 ‍–‍ 75 000 Kč",
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577684",
+          "site": "jobscz",
+          "title": "People Solutions Specialist",
+          "url": "https://www.jobs.cz/rpd/2001577684/?searchId=dd719851-7b2f-4553-8771-8815e7507b58&rps=233",
+          "employer": "TÜV SÜD Czech s.r.o.",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001578220",
+          "site": "jobscz",
+          "title": "Business Development Manager – AJAX | Praha",
+          "url": "https://www.jobs.cz/rpd/2001578220/?searchId=dd719851-7b2f-4553-8771-8815e7507b58&rps=233",
+          "employer": "ABBAS, a.s.",
+          "salary": "60 000 ‍–‍ 90 000 Kč",
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001576457",
+          "site": "jobscz",
+          "title": "Fraud Manager - Praha",
+          "url": "https://www.jobs.cz/rpd/2001576457/?searchId=dd719851-7b2f-4553-8771-8815e7507b58&rps=233",
+          "employer": "ČSOB Československá obchodní banka, a. s.",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001578090",
+          "site": "jobscz",
+          "title": "PROJEKTOVÝ MANAŽER / PROJEKTOVÁ MANAŽERKA - Office – Fit out",
+          "url": "https://www.jobs.cz/rpd/2001578090/?searchId=fceec2b3-f800-46d4-b258-5082de6e5507&rps=233",
+          "employer": "Turner & Townsend PJM Czech Republic s.r.o.",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001551939",
+          "site": "jobscz",
+          "title": "Vedoucí obchodu – média (Praha)",
+          "url": "https://www.jobs.cz/rpd/2001551939/?searchId=fceec2b3-f800-46d4-b258-5082de6e5507&rps=233",
+          "employer": "Český Domov Media House s.r.o.",
+          "salary": "50 000 ‍–‍ 100 000 Kč",
+          "posted": "Aktualizováno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001578068",
+          "site": "jobscz",
+          "title": "PROJEKTOVÝ MANAŽER– Land development & práce s pozemky",
+          "url": "https://www.jobs.cz/rpd/2001578068/?searchId=fceec2b3-f800-46d4-b258-5082de6e5507&rps=233",
+          "employer": "Spolumajitelé Správa s.r.o.",
+          "salary": "80 000 ‍–‍ 100 000 Kč",
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577960",
+          "site": "jobscz",
+          "title": "QA Team Lead (Automation a Systems Testing) | Prague",
+          "url": "https://www.jobs.cz/rpd/2001577960/?searchId=fceec2b3-f800-46d4-b258-5082de6e5507&rps=233",
+          "employer": "Manpower IT",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001578011",
+          "site": "jobscz",
+          "title": "Obchodní manažer – průmyslová řešení (m/ž)",
+          "url": "https://www.jobs.cz/rpd/2001578011/?searchId=fceec2b3-f800-46d4-b258-5082de6e5507&rps=233",
+          "employer": "EQUANS Česká republika",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577974",
+          "site": "jobscz",
+          "title": "Wealth Adviser – Privátní klientela",
+          "url": "https://www.jobs.cz/rpd/2001577974/?searchId=841eb90c-1f21-4536-8696-cc068f06c498&rps=233",
+          "employer": "JOBSTART s.r.o.",
+          "salary": "60 000 ‍–‍ 90 000 Kč",
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577901",
+          "site": "jobscz",
+          "title": "Specialista/ka Treasury & Cash Management",
+          "url": "https://www.jobs.cz/rpd/2001577901/?searchId=841eb90c-1f21-4536-8696-cc068f06c498&rps=233",
+          "employer": "HOFMANN WIZARD s.r.o.",
+          "salary": "60 000 ‍–‍ 80 000 Kč",
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577721",
+          "site": "jobscz",
+          "title": "🛠️ Svářeč CO₂ (m/ž) | Od výkresu k hotovému svařenci | Praha",
+          "url": "https://www.jobs.cz/rpd/2001577721/?searchId=841eb90c-1f21-4536-8696-cc068f06c498&rps=233",
+          "employer": "People Consulting s.r.o.",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577726",
+          "site": "jobscz",
+          "title": "CEO Prague.bio",
+          "url": "https://www.jobs.cz/rpd/2001577726/?searchId=5cf50708-9384-41f9-9e28-77c6acdd7a1f&rps=233",
+          "employer": "Prague.bio, z. s.",
+          "salary": "80 000 Kč",
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577698",
+          "site": "jobscz",
+          "title": "Sales Manager, Laundry solutions",
+          "url": "https://www.jobs.cz/rpd/2001577698/?searchId=5cf50708-9384-41f9-9e28-77c6acdd7a1f&rps=233",
+          "employer": "Electrolux Professional Czech Republic s.r.o.",
+          "salary": "60 000 ‍–‍ 80 000 Kč",
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577456",
+          "site": "jobscz",
+          "title": "Manažer obchodního týmu (m/ž) - Account manažer",
+          "url": "https://www.jobs.cz/rpd/2001577456/?searchId=ccb10aa4-9a4a-4246-b088-e73bd2c74eab&rps=233",
+          "employer": "ATLAS GROUP",
+          "salary": "50 000 ‍–‍ 100 000 Kč",
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577361",
+          "site": "jobscz",
+          "title": "MBC CS Product Management Parts & Service Specialist",
+          "url": "https://www.jobs.cz/rpd/2001577361/?searchId=ccb10aa4-9a4a-4246-b088-e73bd2c74eab&rps=233",
+          "employer": "Mercedes-Benz Česká republika s.r.o.",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001577225",
+          "site": "jobscz",
+          "title": "BRAND MANAGER",
+          "url": "https://www.jobs.cz/rpd/2001577225/?searchId=ccb10aa4-9a4a-4246-b088-e73bd2c74eab&rps=233",
+          "employer": "ALTRO Executive Search",
+          "salary": null,
+          "posted": "Přidáno dnes",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001576710",
+          "site": "jobscz",
+          "title": "SEO Specialist (medior/senior)",
+          "url": "https://www.jobs.cz/rpd/2001576710/?searchId=d8987524-c9f4-494a-9ee0-e1fc69562819&rps=233",
+          "employer": "eVisions Advertising s.r.o.",
+          "salary": null,
+          "posted": "Přidáno včera",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001576598",
+          "site": "jobscz",
+          "title": "Technical Support Specialist – automotive importer",
+          "url": "https://www.jobs.cz/rpd/2001576598/?searchId=d8987524-c9f4-494a-9ee0-e1fc69562819&rps=233",
+          "employer": "Randstad HR Solutions s.r.o.",
+          "salary": null,
+          "posted": "Přidáno včera",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001576583",
+          "site": "jobscz",
+          "title": "Provozní manažer / ka - České Budějovice",
+          "url": "https://www.jobs.cz/rpd/2001576583/?searchId=d8987524-c9f4-494a-9ee0-e1fc69562819&rps=233",
+          "employer": "Fyziocentrum FSÚ a.s.",
+          "salary": "70 000 ‍–‍ 80 000 Kč",
+          "posted": "Přidáno včera",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001576574",
+          "site": "jobscz",
+          "title": "Provozní manažer / ka - Praha",
+          "url": "https://www.jobs.cz/rpd/2001576574/?searchId=d8987524-c9f4-494a-9ee0-e1fc69562819&rps=233",
+          "employer": "Fyziocentrum FSÚ a.s.",
+          "salary": "70 000 ‍–‍ 80 000 Kč",
+          "posted": "Přidáno včera",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001576499",
+          "site": "jobscz",
+          "title": "Vedoucí vývojového týmu (Python/Django & AI agenti)",
+          "url": "https://www.jobs.cz/rpd/2001576499/?searchId=d8987524-c9f4-494a-9ee0-e1fc69562819&rps=233",
+          "employer": "Filipa FLEX, s.r.o.",
+          "salary": "75 000 ‍–‍ 85 000 Kč",
+          "posted": "Přidáno včera",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "2001576508",
+          "site": "jobscz",
+          "title": "Akviziční obchodník: fix 49 000,- + provize",
+          "url": "https://www.jobs.cz/rpd/2001576508/?searchId=d8987524-c9f4-494a-9ee0-e1fc69562819&rps=233",
+          "employer": "Mandario Company s.r.o.",
+          "salary": "60 000 ‍–‍ 90 000 Kč",
+          "posted": "Přidáno včera",
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "554f9468-55cb-4ead-9734-6d13e9642748",
+          "site": "pracecz",
+          "title": "Vendor Marketing Specialist",
+          "url": "https://www.prace.cz/firma/96q5ew-kosik-cz-s-r-o/nabidka/554f9468-55cb-4ead-9734-6d13e9642748/?rps=2077",
+          "employer": "Košík.cz s.r.o.",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "46d3a762-4d0f-433e-855c-4a6bb5759dcd",
+          "site": "pracecz",
+          "title": "Řidič skupiny B",
+          "url": "https://www.prace.cz/nabidka/46d3a762-4d0f-433e-855c-4a6bb5759dcd/?rps=2077",
+          "employer": "C.I.P.A., s.r.o.",
+          "salary": "40 000 – 52 000 Kč/měsíc",
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "8809aea0-eea1-44d4-b90f-1c02b55636d8",
+          "site": "pracecz",
+          "title": "Showroom and sales manager - zástupce showroom Praha",
+          "url": "https://www.prace.cz/nabidka/8809aea0-eea1-44d4-b90f-1c02b55636d8/?rps=2077",
+          "employer": "Sdružení plzeňských obkladačů s.r.o.",
+          "salary": "50 000 – 60 000 Kč/měsíc",
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "6a68f916-2548-49bd-82c5-32d8f425ae00",
+          "site": "pracecz",
+          "title": "Sales Support s maďarštinou",
+          "url": "https://www.prace.cz/firma/h35msx-skupina-citfin/nabidka/6a68f916-2548-49bd-82c5-32d8f425ae00/?rps=2077",
+          "employer": "Skupina Citfin",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "110055",
+          "site": "startupjobs",
+          "title": "Head of Growth – Liiiv, Prague",
+          "url": "https://www.startupjobs.cz/nabidka/110055/head-of-growth-liiiv-prague",
+          "employer": "CreativeDock Czech s.r.o.",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "110041",
+          "site": "startupjobs",
+          "title": "Senior Technical Consultant (Industrial IoT & Machine Vision) (Czech&English)",
+          "url": "https://www.startupjobs.cz/nabidka/110041/senior-technical-consultant-industrial-iot-machine-vision-czech-english",
+          "employer": "Avenga Czechia s.r.o.",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "110031",
+          "site": "startupjobs",
+          "title": "Head of Marketing",
+          "url": "https://www.startupjobs.cz/nabidka/110031/head-of-marketing",
+          "employer": "Freelo",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "110023",
+          "site": "startupjobs",
+          "title": "SEO Specialist (medior/senior) 🤖 SEO, AI i nadupaný mezinárodní tým – přidáš se?",
+          "url": "https://www.startupjobs.cz/nabidka/110023/seo-specialist-medior-senior-seo-ai-i-nadupany-mezinarodni-tym-pridas-se",
+          "employer": "evisions Advertising s.r.o.",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "109425",
+          "site": "startupjobs",
+          "title": "Setter / Telefonní specialista – domlouvání obchodních schůzek",
+          "url": "https://www.startupjobs.cz/nabidka/109425/setter-telefonni-specialista-domlouvani-obchodnich-schuzek",
+          "employer": "Pixtra s.r.o.",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "110019",
+          "site": "startupjobs",
+          "title": "Marketing specialista (AI-first) v Digitoo.ai",
+          "url": "https://www.startupjobs.cz/nabidka/110019/marketing-specialista-ai-first-v-digitoo-ai",
+          "employer": "Digitoo",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "110009",
+          "site": "startupjobs",
+          "title": "Obchodník/ce",
+          "url": "https://www.startupjobs.cz/nabidka/110009/obchodnik-ce",
+          "employer": "PKV Build",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "102617",
+          "site": "startupjobs",
+          "title": "Eventový/á produkční",
+          "url": "https://www.startupjobs.cz/nabidka/102617/eventovy-a-produkcni",
+          "employer": "RTR Events",
+          "salary": "60 - 70 000 Kč / měsíc",
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "109817",
+          "site": "startupjobs",
+          "title": "Specialista/ka technické zákaznické podpory",
+          "url": "https://www.startupjobs.cz/nabidka/109817/specialista-ka-technicke-zakaznicke-podpory",
+          "employer": "Cube IT a.s.",
+          "salary": "36 - 42 000 Kč / měsíc",
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "105509",
+          "site": "startupjobs",
+          "title": "🚘 Firemní řidič (Praha) – hledáme člověka, na kterého je spoleh",
+          "url": "https://www.startupjobs.cz/nabidka/105509/firemni-ridic-praha-hledame-cloveka-na-ktereho-je-spoleh",
+          "employer": "SIMPLY DIGITAL s.r.o.",
+          "salary": "34 - 44 000 Kč / měsíc",
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "109939",
+          "site": "startupjobs",
+          "title": "Převezmi Kvalty, srovnávač autoškol (podíl od 40 %)",
+          "url": "https://www.startupjobs.cz/nabidka/109939/prevezmi-kvalty-srovnavac-autoskol-podil-od-40",
+          "employer": "Kvalty s.r.o.",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "109979",
+          "site": "startupjobs",
+          "title": "Financial Specialist",
+          "url": "https://www.startupjobs.cz/nabidka/109979/financial-specialist",
+          "employer": "Liftago",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "109951",
+          "site": "startupjobs",
+          "title": "Akviziční obchodník pro B2B internet a telekomunikační služby",
+          "url": "https://www.startupjobs.cz/nabidka/109951/akvizicni-obchodnik-pro-b2b-internet-a-telekomunikacni-sluzby",
+          "employer": "PODA",
+          "salary": "40 - 80 000 Kč / měsíc",
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        },
+        {
+          "id": "109975",
+          "site": "startupjobs",
+          "title": "Lektor Machine learningu a Neuronových sítí",
+          "url": "https://www.startupjobs.cz/nabidka/109975/lektor-machine-learningu-a-neuronovych-siti",
+          "employer": "Bee IT",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-08T21:25:57.931536+00:00"
+        }
+      ],
+      "counts": {
+        "jobscz": {
+          "total_found": 240,
+          "new": 86
+        },
+        "pracecz": {
+          "total_found": 136,
+          "new": 12
+        },
+        "startupjobs": {
+          "total_found": 120,
+          "new": 39
+        }
+      },
+      "warnings": []
     }
   ],
   "blacklist": [
