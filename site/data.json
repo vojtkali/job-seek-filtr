@@ -1,138 +1,6 @@
 {
-  "generated_at": "2026-12-10T00:00:50.877666+00:00",
+  "generated_at": "2026-12-11T02:32:48.965555+00:00",
   "runs": [
-    {
-      "run_at": "2026-11-19T18:12:41.127609+00:00",
-      "offers": [
-        {
-          "id": "a844d65c-f368-4491-89c8-48f6f130b2b4",
-          "site": "pracecz",
-          "title": "Regionální manažer prodeje",
-          "url": "https://www.prace.cz/nabidka/a844d65c-f368-4491-89c8-48f6f130b2b4/?rps=2077",
-          "employer": "Hanna Instruments Czech s.r.o.",
-          "salary": null,
-          "posted": "Jen pár hodin",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "7fe76185-0ecd-4838-a65e-1bdbd14a7123",
-          "site": "pracecz",
-          "title": "Obchodní zástupce pro GASTRO segment (M/Ž) | Velkoobchod | Praha",
-          "url": "https://www.prace.cz/nabidka/7fe76185-0ecd-4838-a65e-1bdbd14a7123/?rps=2077",
-          "employer": "JIP východočeská, a.s.",
-          "salary": null,
-          "posted": "Jen pár hodin",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "81d0f7ee-b10d-4988-948f-4b86c644bdf5",
-          "site": "pracecz",
-          "title": "Expert oddělení Category Management - nákupčí CZ a SK (RETAIL)",
-          "url": "https://www.prace.cz/nabidka/81d0f7ee-b10d-4988-948f-4b86c644bdf5/?rps=2077",
-          "employer": "SBR Recruiting",
-          "salary": null,
-          "posted": "Jen pár hodin",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "90f8e467-9936-42bd-99ec-7a96342333ca",
-          "site": "pracecz",
-          "title": "🫶 Hledáme 1 usměvavou posilu do zlatnictví, které dáme pestrou práci a zasloužené příjmy",
-          "url": "https://www.prace.cz/nabidka/90f8e467-9936-42bd-99ec-7a96342333ca/?rps=2077",
-          "employer": "ELODY s.r.o.",
-          "salary": "50 000 – 65 000 Kč/měsíc",
-          "posted": "Jen pár hodin",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "a6e4c82b-ee44-478d-be06-c716db2884b8",
-          "site": "pracecz",
-          "title": "Řidič silostavěče Praha – Čakovice (m/ž) – žádné spaní v kabině, každý den jste doma!",
-          "url": "https://www.prace.cz/nabidka/a6e4c82b-ee44-478d-be06-c716db2884b8/?rps=2077",
-          "employer": "BAUMIT, spol. s r.o.",
-          "salary": null,
-          "posted": "Dnešní",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "efba0041-6e61-4cb0-8057-c0226d29eaa0",
-          "site": "pracecz",
-          "title": "ŘIDIČ/ŘIDIČKA",
-          "url": "https://www.prace.cz/nabidka/efba0041-6e61-4cb0-8057-c0226d29eaa0/?rps=2077",
-          "employer": "Pekárna Kabát s.r.o.",
-          "salary": "50 000 – 60 000 Kč/měsíc",
-          "posted": "Dnešní",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "89c254fa-4350-4f70-9ac9-419b55f63e67",
-          "site": "pracecz",
-          "title": "Supply / Ordering Specialist (zásobování a objednávky)",
-          "url": "https://www.prace.cz/nabidka/89c254fa-4350-4f70-9ac9-419b55f63e67/?rps=2077",
-          "employer": "BAKR s.r.o.",
-          "salary": null,
-          "posted": "Dnešní",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "187563ab-565e-4ced-94c4-bb52ab701df2",
-          "site": "pracecz",
-          "title": "Hledáme promotéry / obchodníky na obchodní centra (200 Kč/h + vysoké odměny z prodejů)",
-          "url": "https://www.prace.cz/nabidka/187563ab-565e-4ced-94c4-bb52ab701df2/?rps=2077",
-          "employer": "THX research s.r.o.",
-          "salary": "40 000 – 70 000 Kč/měsíc",
-          "posted": "Dnešní",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "df525cab-cdf0-43fe-a0b4-e63623ce19bc",
-          "site": "pracecz",
-          "title": "IT Product Owner",
-          "url": "https://www.prace.cz/firma/s5ethe-ge-aviation-czech-s-r-o/nabidka/df525cab-cdf0-43fe-a0b4-e63623ce19bc/?rps=2077",
-          "employer": "GE Aviation Czech s.r.o.",
-          "salary": "80 000 – 90 000 Kč/měsíc",
-          "posted": "Dnešní",
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "cc837752-4e06-4275-a175-6c6102e0ebc8",
-          "site": "pracecz",
-          "title": "Oblastní manažer – Střední Čechy",
-          "url": "https://www.prace.cz/nabidka/cc837752-4e06-4275-a175-6c6102e0ebc8/?rps=2077",
-          "employer": "ČOS - Česká ochranná společnost a.s.",
-          "salary": "50 000 – 60 000 Kč/měsíc",
-          "posted": null,
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        },
-        {
-          "id": "109529",
-          "site": "startupjobs",
-          "title": "Affiliate Partner Manager",
-          "url": "https://www.startupjobs.cz/nabidka/109529/affiliate-partner-manager",
-          "employer": "Apify",
-          "salary": null,
-          "posted": null,
-          "found_at": "2026-11-19T18:12:41.127609+00:00"
-        }
-      ],
-      "counts": {
-        "jobscz": {
-          "total_found": 0,
-          "new": 0
-        },
-        "pracecz": {
-          "total_found": 206,
-          "new": 25
-        },
-        "startupjobs": {
-          "total_found": 40,
-          "new": 1
-        }
-      },
-      "warnings": [
-        "Jobs.cz: nenalezena žádná nabídka. Scraper pravděpodobně potřebuje seřídit (zkontroluj search_urls a detail_url_pattern v config/settings.yaml)."
-      ]
-    },
     {
       "run_at": "2026-11-20T17:45:07.094712+00:00",
       "offers": [
@@ -4524,6 +4392,78 @@
         }
       },
       "warnings": []
+    },
+    {
+      "run_at": "2026-12-11T02:32:48.965555+00:00",
+      "offers": [
+        {
+          "id": "ab73da2c-98bc-41e7-8fa1-6a78b6d98a64",
+          "site": "pracecz",
+          "title": "INTERNATIONAL BUSINESS DEVELOPMENT MANAGER (M/F)",
+          "url": "https://www.prace.cz/firma/6pz60x-m2c/nabidka/ab73da2c-98bc-41e7-8fa1-6a78b6d98a64/?rps=2077",
+          "employer": "M2C",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-11T02:32:48.965555+00:00"
+        },
+        {
+          "id": "ae5c9219-bb5a-4fe2-9c3b-fd20bb1b4894",
+          "site": "pracecz",
+          "title": "Palubní průvodčí (ž/m)",
+          "url": "https://www.prace.cz/nabidka/ae5c9219-bb5a-4fe2-9c3b-fd20bb1b4894/?rps=2077",
+          "employer": "ABS Jets, a.s.",
+          "salary": null,
+          "posted": null,
+          "found_at": "2026-12-11T02:32:48.965555+00:00"
+        },
+        {
+          "id": "d8795637-7362-42b5-8a61-0605c8e8a73e",
+          "site": "pracecz",
+          "title": "ŘIDIČ oprávnění C + E – rozvoz zboží Praha",
+          "url": "https://www.prace.cz/nabidka/d8795637-7362-42b5-8a61-0605c8e8a73e/?rps=2077",
+          "employer": "PEAL a.s.",
+          "salary": "45 000 – 50 000 Kč/měsíc",
+          "posted": null,
+          "found_at": "2026-12-11T02:32:48.965555+00:00"
+        },
+        {
+          "id": "a91dcd24-d241-43b6-b844-e8d331a458ce",
+          "site": "pracecz",
+          "title": "Obchodník pro call centrum Farmíto – 40 000 Kč fix a průměrný výdělek 115 000 Kč!",
+          "url": "https://www.prace.cz/nabidka/a91dcd24-d241-43b6-b844-e8d331a458ce/?rps=2077",
+          "employer": "Farmíto s.r.o.",
+          "salary": "50 000 – 100 000 Kč/měsíc",
+          "posted": null,
+          "found_at": "2026-12-11T02:32:48.965555+00:00"
+        },
+        {
+          "id": "2693f455-bb07-4f56-b447-66d09296b1f0",
+          "site": "pracecz",
+          "title": "Řidič - rozvoz květin",
+          "url": "https://www.prace.cz/nabidka/2693f455-bb07-4f56-b447-66d09296b1f0/?rps=2077",
+          "employer": "STORGE s.r.o.",
+          "salary": "40 000 – 50 000 Kč/měsíc",
+          "posted": null,
+          "found_at": "2026-12-11T02:32:48.965555+00:00"
+        }
+      ],
+      "counts": {
+        "jobscz": {
+          "total_found": 0,
+          "new": 0
+        },
+        "pracecz": {
+          "total_found": 111,
+          "new": 13
+        },
+        "startupjobs": {
+          "total_found": 20,
+          "new": 0
+        }
+      },
+      "warnings": [
+        "Jobs.cz: nenalezena žádná nabídka. Scraper pravděpodobně potřebuje seřídit (zkontroluj search_urls a detail_url_pattern v config/settings.yaml)."
+      ]
     }
   ],
   "blacklist": [
